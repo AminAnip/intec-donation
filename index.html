@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>INTEC Education College Donation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HTML STRUCTURE ===== -->
+<header>
+  <div class="bar">
+    <a href="#home" aria-label="INTEC home"><img src="images/logo.jpg" alt="INTEC – wholly owned subsidiary of UiTM"></a>
+    <nav aria-label="Main">
+      <a href="#home" data-page="home">Home</a>
+      <a href="#governance" data-page="governance">Board of Governance</a>
+      <a href="#donate" data-page="donate">Donate</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- PAGE 1: HOME -->
+<div class="page" id="home">
+  <div class="hero"><div class="wrap">
+    <h1>Help an INTEC student finish what they started.</h1>
+    <p>INTEC Education College welcomes your contribution to support learning, facilities and opportunities for students on their path to university and the accountancy profession.</p>
+    <a class="btn" href="#donate">Donate now</a>
+    <a class="btn ghost" href="#governance">See who oversees funds</a>
+  </div></div>
+
+  <section class="block"><div class="wrap about">
+    <div><h2>About this website</h2></div>
+    <div>
+      <p>This is the official donation page for INTEC Education College, a wholly owned subsidiary of Universiti Teknologi MARA (UiTM), formerly known as KPP/PPP.</p>
+      <p>Here you can learn how the college is governed and give through a DuitNow QR code made out to UITM Private Education Sdn Bhd.</p>
+      <div class="programmes">
+        <span class="chip">Pre-University</span>
+        <span class="chip">Professional Accountancy</span>
+        <span class="chip">Diploma</span>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="block use"><div class="wrap">
+    <h2>Why your support matters</h2>
+    <div class="use-grid">
+      <div><h3>Student access</h3><p>Help students from different backgrounds continue their studies.</p></div>
+      <div><h3>Better learning spaces</h3><p>Support classrooms, resources and campus improvements.</p></div>
+      <div><h3>Clear oversight</h3><p>Five governance bodies guide how the college operates.</p></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- PAGE 2: BOARD OF GOVERNANCE -->
+<div class="page" id="governance">
+  <div class="wrap">
+    <div class="page-head">
+      <h2>Board of Governance</h2>
+      <p>The college is guided by five offices. Select one to read what it covers.</p>
+    </div>
+    <div class="stack" id="stack">
+      <button class="tier" style="--c:var(--olive)" aria-expanded="false"><div><h3>Chief Executive’s Office</h3><small>Leads the college and sets its overall direction.</small></div><span class="plus">+</span></button>
+      <button class="tier" style="--c:var(--forest)" aria-expanded="false"><div><h3>Director of Academic Affairs</h3><small>Looks after programmes, teaching quality and student learning.</small></div><span class="plus">+</span></button>
+      <button class="tier" style="--c:var(--stone)" aria-expanded="false"><div><h3>Finance Department</h3><small>Manages the college’s funds, budgets and financial reporting.</small></div><span class="plus">+</span></button>
+      <button class="tier" style="--c:var(--teal)" aria-expanded="false"><div><h3>Representative from Alumni</h3><small>Brings the voice of INTEC graduates into decisions.</small></div><span class="plus">+</span></button>
+      <button class="tier" style="--c:var(--deep)" aria-expanded="false"><div><h3>Corporate Strategic &amp; Business Development</h3><small>Plans partnerships and long-term growth for the college.</small></div><span class="plus">+</span></button>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 3: DONATION -->
+<div class="page" id="donate">
+  <div class="wrap">
+    <div class="page-head">
+      <h2>Make a donation</h2>
+      <p>Scan the DuitNow QR with any banking or e-wallet app.</p>
+    </div>
+    <div class="donate">
+      <div class="qr-card">
+        <img class="qr" src="images/qr.jpg" alt="DuitNow QR code for UITM Private Education Sdn Bhd">
+        <p class="name">UITM PRIVATE EDUCATION SDN BHD</p>
+        <p class="sub">DuitNow QR</p>
+        <button class="copy" id="copyBtn" type="button">Copy account name</button>
+      </div>
+      <div>
+        <h3 style="font-size:30px">How to donate</h3>
+        <ol class="steps">
+          <li>Open your banking or e-wallet app and choose Scan QR.</li>
+          <li>Scan the code and check that the name reads UITM PRIVATE EDUCATION SDN BHD.</li>
+          <li>Enter your amount and confirm the payment.</li>
+        </ol>
+        <p class="note">Always confirm the recipient name in your app before you pay.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap"><span>© 2025 INTEC Education College</span><span>www.intec.edu.my</span></div></footer>
+<div id="toast" role="status"></div>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script src="script.js"></script>
+</body>
+</html>
